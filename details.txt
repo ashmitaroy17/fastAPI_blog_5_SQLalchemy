@@ -1,0 +1,43 @@
+database.py - 
+Purpose: Sets up the connection to your database.
+Contains:
+SQLAlchemy engine
+SessionLocal (for managing database sessions)
+Base class (for ORM models)
+
+
+
+models.py-
+Purpose: Define database tables as Python classes using SQLAlchemy ORM.
+You define ORM models (classes) that represent database tables.It allows developers to interact with a database using objects in their 
+preferred language instead of writing raw SQL queries
+
+
+
+schemas.py-
+Purpose: Define Pydantic models for request/response validation.
+Works with FastAPI to validate data coming in/out.
+
+
+
+main.py-
+Purpose: Define API endpoints and CRUD operations.
+Can import database, models, and schemas to perform operations.
+
+
+
+app.mount() is used to attach another application or service inside your main FastAPI app at a specific path.
+Mainly for:
+1️⃣ Serving static files
+CSS
+JavaScript
+Images
+2️⃣ Serving media files
+Uploaded images
+Videos
+Documents
+
+What this does:
+👉 /static
+URL: http://localhost:8000/static/style.css
+File served from: static/style.css
